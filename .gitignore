@@ -13,6 +13,10 @@ venv/
 # Uploads (generated clips)
 uploads/
 
+# Lumin AI data
+lumin-ai/data/
+lumin-ai/uploads/
+
 # IDE
 .vscode/
 .idea/
